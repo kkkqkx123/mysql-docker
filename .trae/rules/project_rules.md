@@ -1,1 +1,0 @@
-WSL_TARGET=/home/share/mysql
